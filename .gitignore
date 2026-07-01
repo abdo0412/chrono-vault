@@ -1,0 +1,27 @@
+# Environment variables (SECURITY - DO NOT COMMIT!)
+backend/.env
+.env
+
+# Python / Flask
+backend/venv/
+backend/env/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# React / Node
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development
+frontend/.env.test
+frontend/.env.production
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project Reports / Scripts (Exclude if you only want code)
+*.docx
+fix_rapport.py
